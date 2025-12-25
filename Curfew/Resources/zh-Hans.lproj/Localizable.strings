@@ -1,0 +1,80 @@
+/* 
+  Localizable.strings
+  Curfew
+*/
+
+// General
+"Curfew" = "Curfew";
+"Sleep Well" = "睡个好觉";
+"Settings" = "设置";
+"About" = "关于";
+"Save Settings" = "保存设置";
+"Quit Curfew" = "退出 Curfew";
+"Cancel" = "取消";
+"OK" = "确定";
+
+// Status
+"Curfew Paused" = "宵禁已暂停";
+"Curfew Active" = "宵禁进行中";
+"Protecting your sleep" = "正在守护您的睡眠";
+"Protection paused" = "守护已暂停";
+"Shutdown" = "关机";
+"Wake" = "唤醒";
+"Until Shutdown" = "距关机";
+"Shutdown Soon..." = "即将关机...";
+"Today's curfew passed" = "今日宵禁已过";
+"h" = "小时";
+"m" = "分钟";
+
+// Settings - Time Rule
+"Time Rule" = "时间规则";
+"Shutdown Time" = "关机时间";
+"Wake Time" = "唤醒时间";
+"Bedtime Reminder" = "睡前提醒";
+"Device will shutdown at this time" = "设备将在此时间自动关机";
+"Device will wake up at this time" = "设备将在此时间自动唤醒";
+"Notification before shutdown" = "关机前发送通知提醒";
+
+// Settings - Grace Rule
+"Grace Rule" = "宽限规则";
+"Daily Limit" = "每日宽限次数";
+"Duration per Use" = "每次宽限时长";
+"times" = "次";
+"minutes" = "分钟";
+"Grace limits reset daily at midnight" = "宽限次数会在每日午夜自动重置";
+
+// Settings - Function
+"Function Settings" = "功能设置";
+"Start at Login" = "开机自启动";
+"Language" = "语言";
+"System Default" = "系统默认";
+"Follow System" = "跟随系统";
+
+// Logs
+"Event Logs" = "事件日志";
+"View Logs" = "查看日志";
+"Clear Logs" = "清除日志";
+"No logs available" = "暂无日志记录";
+"Your activity logs will appear here" = "您的操作记录将显示在这里";
+"records" = "条记录";
+
+// Grace
+"Emergency Grace" = "紧急宽限";
+"Delay %d min" = "延迟 %d 分钟";
+"Used" = "已使用";
+"Daily grace limit reached" = "今日宽限次数已用完";
+
+// About
+"v1.0.0" = "v1.0.0";
+"Engineering your sleep schedule\nReplenishing your willpower" = "用工程手段替代意志消耗\n帮助您建立稳定作息节律";
+"Designed by legeling" = "Designed by legeling";
+"Copyright" = "Copyright";
+"Source Code" = "项目源码";
+"Report Issue" = "反馈问题";
+
+// Notifications
+"Good Night" = "睡个好觉 🌙";
+"It's time to sleep. Mac will shutdown in %d minutes." = "时间不早了，Mac 将在 %d 分钟后关机。";
+"Shutdown Imminent" = "即将关机 ⚠️";
+"Mac will shutdown in 1 minute. Good night!" = "Mac 将在 1 分钟后关机。晚安！";
+"Shutdown in %@" = "距关机 %@";

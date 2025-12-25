@@ -1,0 +1,80 @@
+/* 
+  Localizable.strings
+  Curfew
+*/
+
+// General
+"Curfew" = "Curfew";
+"Sleep Well" = "Sleep Well";
+"Settings" = "Settings";
+"About" = "About";
+"Save Settings" = "Save Settings";
+"Quit Curfew" = "Quit Curfew";
+"Cancel" = "Cancel";
+"OK" = "OK";
+
+// Status
+"Curfew Paused" = "Curfew Paused";
+"Curfew Active" = "Curfew Active";
+"Protecting your sleep" = "Protecting your sleep";
+"Protection paused" = "Protection paused";
+"Shutdown" = "Shutdown";
+"Wake" = "Wake";
+"Until Shutdown" = "Until Shutdown";
+"Shutdown Soon..." = "Shutdown Soon...";
+"Today's curfew passed" = "Today's curfew passed";
+"h" = "h";
+"m" = "m";
+
+// Settings - Time Rule
+"Time Rule" = "Time Rule";
+"Shutdown Time" = "Shutdown Time";
+"Wake Time" = "Wake Time";
+"Bedtime Reminder" = "Bedtime Reminder";
+"Device will shutdown at this time" = "Device will shutdown at this time";
+"Device will wake up at this time" = "Device will wake up at this time";
+"Notification before shutdown" = "Notification before shutdown";
+
+// Settings - Grace Rule
+"Grace Rule" = "Grace Rule";
+"Daily Limit" = "Daily Limit";
+"Duration per Use" = "Duration per Use";
+"times" = "times";
+"minutes" = "minutes";
+"Grace limits reset daily at midnight" = "Grace limits reset daily at midnight";
+
+// Settings - Function
+"Function Settings" = "Function Settings";
+"Start at Login" = "Start at Login";
+"Language" = "Language";
+"System Default" = "System Default";
+"Follow System" = "Follow System";
+
+// Logs
+"Event Logs" = "Event Logs";
+"View Logs" = "View Logs";
+"Clear Logs" = "Clear Logs";
+"No logs available" = "No logs available";
+"Your activity logs will appear here" = "Your activity logs will appear here";
+"records" = "records";
+
+// Grace
+"Emergency Grace" = "Emergency Grace";
+"Delay %d min" = "Delay %d min";
+"Used" = "Used";
+"Daily grace limit reached" = "Daily grace limit reached";
+
+// About
+"v1.0.0" = "v1.0.0";
+"Engineering your sleep schedule\nReplenishing your willpower" = "Engineering your sleep schedule\nReplenishing your willpower";
+"Designed by legeling" = "Designed by legeling";
+"Copyright" = "Copyright";
+"Source Code" = "Source Code";
+"Report Issue" = "Report Issue";
+
+// Notifications
+"Good Night" = "Good Night 🌙";
+"It's time to sleep. Mac will shutdown in %d minutes." = "It's time to sleep. Mac will shutdown in %d minutes.";
+"Shutdown Imminent" = "Shutdown Imminent ⚠️";
+"Mac will shutdown in 1 minute. Good night!" = "Mac will shutdown in 1 minute. Good night!";
+"Shutdown in %@" = "Shutdown in %@";
