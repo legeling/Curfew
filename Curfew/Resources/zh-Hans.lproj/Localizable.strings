@@ -78,3 +78,7 @@
 "Shutdown Imminent" = "即将关机 ⚠️";
 "Mac will shutdown in 1 minute. Good night!" = "Mac 将在 1 分钟后关机。晚安！";
 "Shutdown in %@" = "距关机 %@";
+
+// Warning Bubble
+"Device will shutdown soon" = "设备即将关闭，请注意";
+"Saving work..." = "请立即保存工作！";

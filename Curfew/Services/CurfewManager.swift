@@ -83,6 +83,7 @@ class CurfewManager: ObservableObject {
     }
     
     @Published var timeUntilShutdown: TimeInterval = 0
+    @Published var showWarningBubble: Bool = false
     
     // MARK: - Services
     
@@ -210,6 +211,17 @@ class CurfewManager: ObservableObject {
                 displayStatus = .countingDown(hours: hours, minutes: minutes)
             } else {
                 displayStatus = .imminent
+            }
+            
+            // Show warning bubble if within 5 minutes (300 seconds)
+            if timeUntilShutdown <= 300 && timeUntilShutdown > 0 {
+                if !showWarningBubble {
+                    showWarningBubble = true
+                }
+            } else {
+                if showWarningBubble {
+                    showWarningBubble = false
+                }
             }
         }
     }

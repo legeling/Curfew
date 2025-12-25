@@ -20,10 +20,10 @@
 
 <p align="center">
   <a href="README.md">English</a> •
-  <a href="#功能特性">功能特性</a> •
-  <a href="#安装方式">安装方式</a> •
-  <a href="#使用说明">使用说明</a> •
-  <a href="#贡献指南">贡献指南</a>
+  <a href="#features">功能特性</a> •
+  <a href="#installation">安装方式</a> •
+  <a href="#usage">使用说明</a> •
+  <a href="#contributing">贡献指南</a>
 </p>
 
 ---
@@ -36,6 +36,8 @@
 </p>
 -->
 
+<a id="features"></a>
+
 ## ✨ 功能特性
 
 | 功能            | 描述                               |
@@ -47,6 +49,8 @@
 | 🚀 **开机自启** | 设置后无需操心——静默运行在菜单栏   |
 | 🌍 **多语言**   | 支持中英文切换（即时生效！）       |
 | 🎨 **原生设计** | 使用 SwiftUI 构建，完美融入 macOS  |
+
+<a id="installation"></a>
 
 ## 📦 安装方式
 
@@ -74,6 +78,8 @@ cp .build/release/Curfew Curfew.app/Contents/MacOS/
 # 运行
 open Curfew.app
 ```
+
+<a id="usage"></a>
 
 ## 🚀 使用说明
 
@@ -105,6 +111,8 @@ open Curfew.app
 - **UI 框架**：SwiftUI
 - **平台**：macOS 13+（Ventura 及更高版本）
 - **架构**：菜单栏应用 + 后台服务
+
+<a id="contributing"></a>
 
 ## 🤝 贡献指南
 

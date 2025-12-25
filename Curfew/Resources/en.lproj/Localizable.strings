@@ -78,3 +78,7 @@
 "Shutdown Imminent" = "Shutdown Imminent ⚠️";
 "Mac will shutdown in 1 minute. Good night!" = "Mac will shutdown in 1 minute. Good night!";
 "Shutdown in %@" = "Shutdown in %@";
+
+// Warning Bubble
+"Device will shutdown soon" = "Device will shutdown soon";
+"Saving work..." = "Please save your work immediately!";

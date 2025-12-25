@@ -28,6 +28,12 @@ struct CurfewApp: App {
         }
         .menuBarExtraStyle(.window)
     }
+    
+    // Listen for warning bubble state changes
+            .onChange(of: curfewManager.showWarningBubble) { show in
+                appDelegate.toggleWarningWindow(show)
+            }
+    }
 }
 
 // MARK: - App Delegate
@@ -35,6 +41,7 @@ struct CurfewApp: App {
 class AppDelegate: NSObject, NSApplicationDelegate {
     var settingsWindow: NSWindow?
     var logsWindow: NSWindow?
+    var warningWindow: NSWindow?
     
     func applicationDidFinishLaunching(_ notification: Notification) {
         // 让应用作为菜单栏应用运行 (不在 Dock 显示)
@@ -103,6 +110,34 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         
         logsWindow?.makeKeyAndOrderFront(nil)
         NSApp.activate(ignoringOtherApps: true)
+    }
+    
+    func toggleWarningWindow(_ show: Bool) {
+        if show {
+            if warningWindow == nil {
+                let warningView = WarningView()
+                    .environmentObject(CurfewManager.shared)
+                
+                let window = NSWindow(
+                    contentRect: NSRect(x: 0, y: 0, width: 320, height: 320),
+                    styleMask: [.borderless], // 无边框
+                    backing: .buffered,
+                    defer: false
+                )
+                window.isOpaque = false
+                window.backgroundColor = .clear
+                window.level = .floating // 置顶
+                window.contentView = NSHostingView(rootView: warningView)
+                window.center()
+                window.isReleasedWhenClosed = false
+                
+                warningWindow = window
+            }
+            warningWindow?.makeKeyAndOrderFront(nil)
+        } else {
+            warningWindow?.close()
+            warningWindow = nil
+        }
     }
     
     private func showWelcomeAlert() {

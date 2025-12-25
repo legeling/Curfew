@@ -36,6 +36,8 @@
 </p>
 -->
 
+<a id="features"></a>
+
 ## ✨ Features
 
 | Feature                   | Description                                                 |
@@ -47,6 +49,8 @@
 | 🚀 **Start at Login**     | Set it and forget it — runs silently in menu bar            |
 | 🌍 **Multi-language**     | Supports English and Simplified Chinese (instant switch!)   |
 | 🎨 **Native Design**      | Built with SwiftUI for a seamless macOS experience          |
+
+<a id="installation"></a>
 
 ## 📦 Installation
 
@@ -74,6 +78,8 @@ cp .build/release/Curfew Curfew.app/Contents/MacOS/
 # Run
 open Curfew.app
 ```
+
+<a id="usage"></a>
 
 ## 🚀 Usage
 
@@ -105,6 +111,8 @@ open Curfew.app
 - **UI Framework**: SwiftUI
 - **Platform**: macOS 13+ (Ventura and later)
 - **Architecture**: Menu bar application with background services
+
+<a id="contributing"></a>
 
 ## 🤝 Contributing
 
